@@ -1,0 +1,66 @@
+{
+  "best_model": "Logistic Regression",
+  "chosen_threshold": 0.18,
+  "at_default_threshold": {
+    "threshold": 0.5,
+    "accuracy": 0.9737,
+    "precision": 0.9756,
+    "recall": 0.9524,
+    "f1": 0.9639,
+    "missed_cancers": 2,
+    "false_alarms": 1
+  },
+  "at_tuned_threshold": {
+    "threshold": 0.18,
+    "accuracy": 0.9561,
+    "precision": 0.9111,
+    "recall": 0.9762,
+    "f1": 0.9425,
+    "missed_cancers": 1,
+    "false_alarms": 4
+  },
+  "search_results": {
+    "Random Forest": {
+      "best_params": {
+        "clf__max_depth": 8,
+        "clf__max_features": "sqrt",
+        "clf__min_samples_split": 2,
+        "clf__n_estimators": 121
+      },
+      "cv_f1": 0.955
+    },
+    "Gradient Boosting": {
+      "best_params": {
+        "clf__learning_rate": 0.09708330050798324,
+        "clf__max_depth": 3,
+        "clf__n_estimators": 152,
+        "clf__subsample": 0.7692681476866446
+      },
+      "cv_f1": 0.9615
+    },
+    "SVM (RBF)": {
+      "best_params": {
+        "clf__C": 15.702970884055382,
+        "clf__gamma": 0.006251373574521752
+      },
+      "cv_f1": 0.9669
+    },
+    "KNN": {
+      "best_params": {
+        "clf__n_neighbors": 3,
+        "clf__weights": "distance"
+      },
+      "cv_f1": 0.9633
+    },
+    "Neural Net (MLP)": {
+      "best_params": {
+        "clf__alpha": 0.00031489116479568613,
+        "clf__hidden_layer_sizes": [
+          32
+        ],
+        "clf__learning_rate_init": 0.0015255793090045732
+      },
+      "cv_f1": 0.9733
+    }
+  }
+}

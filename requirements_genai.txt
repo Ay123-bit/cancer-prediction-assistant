@@ -1,0 +1,10 @@
+streamlit
+SpeechRecognition
+gTTS
+ollama
+requests
+scipy
+matplotlib
+pandas
+joblib
+scikit-learn

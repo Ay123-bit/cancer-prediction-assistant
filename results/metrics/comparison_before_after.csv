@@ -1,0 +1,5 @@
+,Accuracy (before),Precision (before),Recall (before),F1 Score (before),ROC-AUC (before),Accuracy (after),Precision (after),Recall (after),F1 Score (after),ROC-AUC (after),F1 gain
+Linear Regression,0.9649,1.0,0.9048,0.95,0.997,0.9737,0.9756,0.9524,0.9639,0.997,0.0139
+Logistic Regression,0.9649,0.975,0.9286,0.9512,0.996,0.9737,0.9756,0.9524,0.9639,0.996,0.0127
+PCA + Logistic,0.9737,1.0,0.9286,0.963,0.997,0.9737,1.0,0.9286,0.963,0.997,0.0
+Sigmoid (scratch),0.9825,1.0,0.9524,0.9756,0.9967,0.9825,1.0,0.9524,0.9756,0.9983,0.0

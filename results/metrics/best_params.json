@@ -1,0 +1,31 @@
+{
+  "Linear Regression": {
+    "best_params": {
+      "clf__threshold": 0.4
+    },
+    "cv_f1": 0.9524
+  },
+  "Logistic Regression": {
+    "best_params": {
+      "clf__C": 1,
+      "clf__penalty": "l2",
+      "clf__solver": "liblinear"
+    },
+    "cv_f1": 0.964
+  },
+  "PCA + Logistic": {
+    "best_params": {
+      "clf__C": 1,
+      "pca__n_components": 10
+    },
+    "cv_f1": 0.9671
+  },
+  "Sigmoid (scratch)": {
+    "best_params": {
+      "clf__epochs": 1000,
+      "clf__l2": 0.0,
+      "clf__lr": 0.01
+    },
+    "cv_f1": 0.9699
+  }
+}
